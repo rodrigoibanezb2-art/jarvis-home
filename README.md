@@ -1,0 +1,14 @@
+# Jarvis Home v1.0
+Panel web para iPhone 6 (iOS 12), sin dependencias ni compilación.
+
+## Publicar
+1. Crear repositorio público `jarvis-home` en GitHub (no subir información privada).
+2. Subir index.html, style.css, app.js e icon.png a la raíz de la rama main.
+3. Settings > Pages > Deploy from a branch > main / (root) > Save.
+4. Abrir la URL que GitHub Pages indique en Safari del iPhone.
+5. Compartir > Añadir a pantalla de inicio. Abrir el acceso directo y girar horizontalmente.
+6. Ajustes > Pantalla y brillo > Bloqueo automático > Nunca, si está disponible. Acceso guiado opcional (Ajustes > General > Accesibilidad en iOS 12).
+
+El reloj usa la hora local configurada en el iPhone (configurar Chile). Clima de Parral mediante Open-Meteo, actualizado cada 15 minutos mientras la página esté activa. Agenda manual guardada en localStorage del navegador, no sincronizada ni respaldada. No almacenar información sensible. El modo nocturno se activa entre 22:00 y 07:00; botón lunar permite cambiarlo temporalmente. No se informa el porcentaje de batería porque Safari no ofrece acceso fiable a ese dato. Sin conexión puede fallar la carga de la página o clima. No incluye asistente por voz. Revisar estado de batería antes de uso continuo.
+
+Se han evitado APIs modernas y CSS Grid para favorecer Safari antiguo; no se ha probado en un iPhone físico. Las condiciones de Open-Meteo permiten uso gratuito no comercial según su documentación; revisar si cambia el uso.
